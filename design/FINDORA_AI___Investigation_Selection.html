@@ -1,0 +1,1038 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FINDORA AI — Choose Your Investigation</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76c079e7eaa07476===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-cyan': '#00B4D8',
+        'electric-cyan-glow': '#50D9FE',
+        'midnight-navy': '#0B132B',
+        'silver-chrome': '#D8DADD',
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#131A33',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#282F49',
+        'light-on-primary-container': '#EFF0FF',
+        'light-secondary': '#00677D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBF5FF',
+        'light-on-secondary-container': '#003642',
+        'light-tertiary': '#5D4127',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEE2',
+        'light-on-tertiary-container': '#2C1603',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D8DADD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F7',
+        'light-surface-container': '#ECEEF1',
+        'light-surface-container-high': '#E6E8EB',
+        'light-surface-container-highest': '#E0E3E6',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E3E1EA',
+        'light-on-surface-variant': '#45464D',
+        'light-outline': '#76767E',
+        'light-outline-variant': '#C6C6CE',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F4',
+        'light-inverse-primary': '#BEC5E5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#BEC5E5',
+        'dark-on-primary': '#282F49',
+        'dark-primary-container': '#0B132B',
+        'dark-on-primary-container': '#EFF0FF',
+        'dark-secondary': '#4CD6FB',
+        'dark-on-secondary': '#003642',
+        'dark-secondary-container': '#004E5F',
+        'dark-on-secondary-container': '#DBF5FF',
+        'dark-tertiary': '#E8BF9D',
+        'dark-on-tertiary': '#442B13',
+        'dark-tertiary-container': '#442B13',
+        'dark-on-tertiary-container': '#FFEEE2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101416',
+        'dark-on-background': '#E0E3E6',
+        'dark-surface': '#101416',
+        'dark-surface-dim': '#101416',
+        'dark-surface-bright': '#363A3C',
+        'dark-surface-container-lowest': '#0B0F11',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2D',
+        'dark-surface-container-highest': '#323538',
+        'dark-on-surface': '#E0E3E6',
+        'dark-surface-variant': '#45464D',
+        'dark-on-surface-variant': '#C6C6CE',
+        'dark-outline': '#909098',
+        'dark-outline-variant': '#45464D',
+        'dark-inverse-surface': '#E0E3E6',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#565D79',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Blinker"', 'sans-serif'],
+        'headline': ['"Blinker"', 'sans-serif'],
+        'title': ['"Blinker"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Ubuntu"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['42px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '15px', letterSpacing: '0.4px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '180ms',
+        'panel-float': '6000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'panel-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'panel-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Blinker:wght@300;400;600;700&amp;family=Ubuntu:wght@400;500;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <!-- React 18, Motion for React, and TypeScript/JSX runtime -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/framer-motion@11.11.17/dist/framer-motion.js"></script>
+  <script crossorigin src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    /* Bright pearl-grey, silver and white atmospheric studio backdrop */
+    .studio-atmosphere {
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 62%, rgba(255, 255, 255, 0.98) 0%, rgba(236, 238, 241, 0.94) 48%, rgba(214, 218, 224, 0.90) 100%);
+    }
+
+    /* Subtle atmospheric light rays emanating from central device */
+    .light-rays {
+      background:
+        conic-gradient(
+          from 180deg at 50% 78%,
+          transparent 0deg,
+          rgba(255, 255, 255, 0.42) 18deg,
+          transparent 34deg,
+          rgba(0, 180, 216, 0.06) 52deg,
+          transparent 70deg,
+          rgba(255, 255, 255, 0.36) 90deg,
+          transparent 112deg,
+          rgba(0, 180, 216, 0.05) 132deg,
+          transparent 150deg,
+          rgba(255, 255, 255, 0.38) 170deg,
+          transparent 180deg
+        );
+    }
+
+    /* Translucent frosted glass panel elevation */
+    .scenario-glass {
+      box-shadow:
+        0 30px 60px -14px rgba(11, 19, 43, 0.13),
+        0 6px 16px -4px rgba(11, 19, 43, 0.06),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.92);
+    }
+
+    /* Soft radial edge fade for studio product render */
+    .device-blend {
+      -webkit-mask-image: radial-gradient(ellipse 68% 68% at 50% 52%, #000 38%, rgba(0, 0, 0, 0.55) 64%, transparent 94%);
+      mask-image: radial-gradient(ellipse 68% 68% at 50% 52%, #000 38%, rgba(0, 0, 0, 0.55) 64%, transparent 94%);
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.85; }
+    }
+    .wing-glow {
+      animation: pulseGlow 4.4s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .wing-glow { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div id="root"></div>
+
+  <script id="findora-tsx" type="text/plain" data-stitch-original-script="929047f04f7a17f5===../../images/evidence_camera_lost.jpg|||5fb1480c4609a7a9===../../images/evidence_keys_lost.jpg|||052c14e23d0f7636===../../images/evidence_watch_found.jpg|||863b7fc36e4d41b3===../../images/evidence_headphones_found.jpg|||162b5b3faa035d4b===../../images/device_winged_pedestal.jpg|||052c14e23d0f7636===../../images/evidence_watch_found.jpg">
+    const { useState, useEffect, useRef } = React;
+    const { motion, useReducedMotion } = window.Motion;
+
+    interface ScenarioPanelData {
+      id: string;
+      tabTitle: string;
+      subtitle: string;
+      statusLabel: string;
+      imageSrc: string;
+      imageAlt: string;
+      locked: boolean;
+      side: 'left' | 'right';
+      rotateY: number;
+      scale: number;
+      depth: number;
+      offsetYClass: string;
+      floatY: number[];
+      floatDuration: number;
+      zIndexClass: string;
+    }
+
+    const SCENARIO_PANELS: ScenarioPanelData[] = [
+      {
+        id: 'section-a1',
+        tabTitle: 'SECTION A/1',
+        subtitle: 'I LOST SOMETHING',
+        statusLabel: 'LOADING',
+        imageSrc: 'https://lh3.googleusercontent.com/aida/ALJJyrBWcND4_VqIbLiSOiSAa3ppUxg_XRTJeJxe0sbSR0WCeX68D5E9997Z8Frw85ApGxay7MTOvYFQ5ZDe57weL1mJ_P45wi5jRgqkl8UeSYtXfluljWcNOeFwAIH2Gmajnau5QXel0IBUCkmzhd6cVyxP88hlg8sNsPCA55W3RA6jf96ATa-QB2GBXO7o0ciYZgOIIIKYUb4XEkfax4CmCIw75xAI1-oTS_1ZR3Aw3gK4tLWpJUSQ-OBFV-JobLzt',
+        imageAlt: 'Lost silver rangefinder camera evidence',
+        locked: true,
+        side: 'left',
+        rotateY: 22,
+        scale: 0.88,
+        depth: 0.06,
+        offsetYClass: 'lg:-mt-6',
+        floatY: [0, -11, 0],
+        floatDuration: 6.4,
+        zIndexClass: 'z-20',
+      },
+      {
+        id: 'case-ev-409',
+        tabTitle: 'LOST // EV-409',
+        subtitle: 'ACTIVE REPORT',
+        statusLabel: 'SCANNING',
+        imageSrc: 'https://lh3.googleusercontent.com/aida/ALJJyrBHIzOVXv3QFE9OhCxKQ-Ox2JtN4sKgey1R7XSzObWusuA-IZPLjrMtc0sr97zrFmsQM-h11fKsJ3Z7D-TvJaoXMcqssL7t02gCKdHIo6dsVDdgKutklZWhtG4YrJ1bnpVmUrFV2gVEBv4X9WetTRrJCb9jUXQ2QpDmCUShiQYApmU7ZZ3u20NvbVWjJ5TTwi2OwKfl3YMZyfUBsU6G1nPyQK4X4hhc2GhGO3RKoLbZlC7T8SWF1lQ6nuye',
+        imageAlt: 'Titanium smart key fob evidence',
+        locked: false,
+        side: 'left',
+        rotateY: 8,
+        scale: 1.03,
+        depth: 0.04,
+        offsetYClass: 'lg:mt-4',
+        floatY: [0, 8, 0],
+        floatDuration: 7.6,
+        zIndexClass: 'z-30',
+      },
+      {
+        id: 'match-948',
+        tabTitle: 'MATCH // 94.8%',
+        subtitle: 'DISCOVER A MATCH',
+        statusLabel: 'VERIFIED',
+        imageSrc: 'https://lh3.googleusercontent.com/aida/ALJJyrC2VlEopwJAazONCj_jrM9Z1FL6fKeQ9H-mB5iawKmwHodKX1xMsk80r1xRomnSUMhZ4oS8qiqfAgsd6yw6Hkp6xLRX5e9kWtmimr8njVZat1QmO5Isfd94DR6lzk5EDkytsMkQ-31jmRKrfzcTvUssAHuWAaoZy8tP1TaPPwRnZMO8FLYnVO4J5fOHjBGNw2Y0tHbqzb8rnsZNhI4O6Y7gR1zJSnZRGR_Nx3h--aClR2mSTejpwGNxlLLl5enT',
+        imageAlt: 'Found steel chronograph watch match',
+        locked: false,
+        side: 'right',
+        rotateY: -8,
+        scale: 1.03,
+        depth: 0.04,
+        offsetYClass: 'lg:mt-4',
+        floatY: [-3, 9, -3],
+        floatDuration: 7.1,
+        zIndexClass: 'z-30',
+      },
+      {
+        id: 'section-b2',
+        tabTitle: 'SECTION B/2',
+        subtitle: 'I FOUND SOMETHING',
+        statusLabel: 'READY',
+        imageSrc: 'https://lh3.googleusercontent.com/aida/ALJJyrD87iwqMuMmCJtBkBgRetnkPlf8Btycb7DzxIut9kMBKcq1IBV6mRu2vSuViNHwKxDHiaP5WgjRglXZj9-5ZUYYlj6sTJ2pO6AC5uK4hYqEeP9ZoGlK8ur7tPkPLVGDic2uv-hMuNFh-PBYerY8NCWH1KnwsfKcWTHuuq4BATWxp0puVY6cgcEMdtKmTKOhPxavglsYmkmcl-G6e66J_lDEc0wu7zSjQsjpqM-wJiCDaUhqDD3dJd3qt4Ci21xZLuw6Iw',
+        imageAlt: 'Found silver wireless headphones evidence',
+        locked: true,
+        side: 'right',
+        rotateY: -22,
+        scale: 0.88,
+        depth: 0.06,
+        offsetYClass: 'lg:-mt-6',
+        floatY: [0, -12, 0],
+        floatDuration: 6.8,
+        zIndexClass: 'z-20',
+      },
+    ];
+
+    const ScenarioGlassPanel: React.FC<{
+      panel: ScenarioPanelData;
+      isSelected: boolean;
+      onSelect: (id: string) => void;
+      parallax: { x: number; y: number };
+      reducedMotion: boolean | null;
+      index: number;
+    }> = ({ panel, isSelected, onSelect, parallax, reducedMotion, index }) => {
+      const [hovered, setHovered] = useState(false);
+
+      const tx = reducedMotion ? 0 : parallax.x * panel.depth * 360;
+      const ty = reducedMotion ? 0 : parallax.y * panel.depth * 220;
+
+      return (
+        <motion.div
+          initial={reducedMotion ? undefined : { opacity: 0, y: 26, scale: 0.92 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={{ duration: 0.55, delay: 0.42 + index * 0.09, ease: 'easeOut' }}
+          className={`relative ${panel.offsetYClass} ${hovered || isSelected ? 'z-50' : panel.zIndexClass} cursor-pointer`}
+          style={{
+            transform: `translate3d(${tx}px, ${ty}px, 0)`,
+            transition: 'transform 160ms ease-out',
+            perspective: '1200px',
+          }}
+          onMouseEnter={() => setHovered(true)}
+          onMouseLeave={() => setHovered(false)}
+          onClick={() => onSelect(panel.id)}
+          role="button"
+          tabIndex={0}
+          aria-pressed={isSelected}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              onSelect(panel.id);
+            }
+          }}
+        >
+          <motion.div
+            animate={reducedMotion ? undefined : { y: panel.floatY }}
+            transition={{ duration: panel.floatDuration, repeat: Infinity, ease: 'easeInOut' }}
+          >
+            <motion.div
+              animate={{
+                rotateY: hovered || isSelected ? 0 : panel.rotateY,
+                scale: hovered || isSelected ? 1.06 : panel.scale,
+                y: hovered || isSelected ? -8 : 0,
+              }}
+              transition={{ type: 'spring', stiffness: 250, damping: 22 }}
+              style={{ transformStyle: 'preserve-3d' }}
+            >
+              {/* Folder Tab Header */}
+              <div className="flex items-end">
+                <div
+                  className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-t-md border-t border-l border-r backdrop-blur-2xl transition-colors duration-state-change ${
+                    hovered || isSelected
+                      ? 'bg-light-surface-container-lowest/90 border-electric-cyan'
+                      : 'bg-light-surface-container-high/65 border-light-outline-variant/70'
+                  }`}
+                >
+                  <span
+                    className={`w-1.5 h-1.5 rounded-full ${
+                      hovered || isSelected ? 'bg-electric-cyan' : 'bg-light-on-surface'
+                    }`}
+                  />
+                  <span className="font-mono text-label-md text-light-on-surface uppercase tracking-wider">
+                    {panel.tabTitle}
+                  </span>
+                </div>
+              </div>
+
+              {/* Large Translucent Rectangular Glass Panel */}
+              <article
+                className={`relative w-56 xl:w-64 h-72 xl:h-80 rounded-b-lg rounded-tr-lg bg-light-surface-container-lowest/55 backdrop-blur-2xl border p-4 flex flex-col justify-between scenario-glass transition-colors duration-state-change ${
+                  hovered || isSelected ? 'border-electric-cyan' : 'border-light-outline-variant/65'
+                }`}
+              >
+                {/* Top Micro Header + Lock Icon */}
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-headline text-title-md text-light-on-surface tracking-wide uppercase">
+                    {panel.subtitle}
+                  </span>
+                  <span
+                    className={`material-symbols-outlined text-[16px] ${
+                      hovered || isSelected ? 'text-light-secondary' : 'text-light-on-surface-variant'
+                    }`}
+                    aria-hidden="true"
+                  >
+                    {panel.locked ? 'lock' : 'verified'}
+                  </span>
+                </div>
+
+                {/* Central Evidence Photograph with Subtle Crosshair Framing */}
+                <div className="relative flex-1 my-3 rounded-md overflow-hidden border border-light-outline-variant/50 bg-light-surface-container-low/80">
+                  <img
+                    src={panel.imageSrc}
+                    alt={panel.imageAlt}
+                    className="w-full h-full object-cover"
+                  />
+                  {/* Subtle Corner Crosshair Reticles */}
+                  <svg
+                    className="pointer-events-none absolute inset-0 w-full h-full opacity-35"
+                    viewBox="0 0 200 200"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  >
+                    <line x1="0" y1="0" x2="200" y2="200" stroke="#76767E" strokeWidth="0.6" />
+                    <line x1="200" y1="0" x2="0" y2="200" stroke="#76767E" strokeWidth="0.6" />
+                  </svg>
+                </div>
+
+                {/* Bottom Technical Status */}
+                <div className="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+                  <div className="flex items-center gap-1.5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-electric-cyan" />
+                    <span className="font-mono text-body-sm text-light-on-surface-variant uppercase tracking-wider">
+                      {panel.statusLabel}
+                    </span>
+                  </div>
+                  <span className="font-mono text-body-sm text-light-secondary uppercase">
+                    {isSelected ? 'ACTIVE' : 'SELECT'}
+                  </span>
+                </div>
+              </article>
+            </motion.div>
+          </motion.div>
+
+          {/* Subtle Suspended Shadow Beneath Panel */}
+          <div
+            className="pointer-events-none mx-auto mt-3 w-40 h-3 rounded-full bg-midnight-navy/10 blur-lg"
+            aria-hidden="true"
+          />
+        </motion.div>
+      );
+    };
+
+    /**
+     * WingedMechanicalDevice:
+     * Bottom-center realistic white & silver mechanical pedestal (~30% larger) with central
+     * rectangular body and two large hinged side panels opening outward.
+     */
+    const WingedMechanicalDevice: React.FC<{
+      selectedId: string;
+      parallax: { x: number; y: number };
+      reducedMotion: boolean | null;
+    }> = ({ selectedId, parallax, reducedMotion }) => {
+      const tx = reducedMotion ? 0 : parallax.x * 10;
+      const ty = reducedMotion ? 0 : parallax.y * 6;
+
+      return (
+        <motion.div
+          initial={reducedMotion ? undefined : { opacity: 0.7, scale: 0.94, y: 14 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 0.7, ease: 'easeOut' }}
+          data-spline-ready="true"
+          data-spline-container="winged-mechanical-pedestal"
+          data-device-state="open"
+          className="relative w-full max-w-3xl mx-auto flex flex-col items-center pointer-events-none select-none"
+          style={{
+            transform: `translate3d(${tx}px, ${ty}px, 0)`,
+            transition: 'transform 180ms ease-out',
+            perspective: '1200px',
+          }}
+        >
+          {/* Subtle Mechanical Floating & Wing Breathing Motion */}
+          <motion.div
+            className="relative w-full max-w-[700px] flex items-center justify-center"
+            animate={
+              reducedMotion
+                ? undefined
+                : {
+                    y: [0, -4, 0],
+                    scale: [1, 1.008, 1],
+                  }
+            }
+            transition={{ duration: 6.5, repeat: Infinity, ease: 'easeInOut' }}
+          >
+            {/* Central Core Illumination & Soft Scanning Light */}
+            <motion.div
+              initial={reducedMotion ? undefined : { opacity: 0, scale: 0.6 }}
+              animate={{ opacity: 0.85, scale: 1 }}
+              transition={{ duration: 0.55, delay: 0.32, ease: 'easeOut' }}
+              className="pointer-events-none absolute inset-x-36 top-8 bottom-8 rounded-full bg-electric-cyan/20 blur-2xl"
+              aria-hidden="true"
+            />
+
+            {/* Illuminated White & Subtle Cyan Wing Surface Glows */}
+            <motion.div
+              initial={reducedMotion ? undefined : { opacity: 0 }}
+              animate={{ opacity: 0.85 }}
+              transition={{ duration: 0.5, delay: 0.25 }}
+              className="pointer-events-none absolute left-10 top-10 w-44 h-28 rounded-full bg-light-surface-bright/85 blur-2xl wing-glow"
+              aria-hidden="true"
+            />
+            <motion.div
+              initial={reducedMotion ? undefined : { opacity: 0 }}
+              animate={{ opacity: 0.85 }}
+              transition={{ duration: 0.5, delay: 0.40 }}
+              className="pointer-events-none absolute right-10 top-10 w-44 h-28 rounded-full bg-light-surface-bright/85 blur-2xl wing-glow"
+              aria-hidden="true"
+            />
+
+            {/* Open Winged Mechanical Pedestal */}
+            <img
+              src="https://lh3.googleusercontent.com/aida/ALJJyrCCkDgvHcVVA8GDxX3OfVtdlne9xi8Hzb3hzcFTgvwRi6-Nf-YKIobgWdnGm6rV03DZAQbVrz5hMOWfUdeDofbu_uePUQs_qzoqidV-bkFpgyevmciyVhIwLshIOGL1f3sqqzv5OSCV1glT0IpkE4KKVgL05mDke6-3dx61UhSW4QxZbAGOMB4kbV4nXpfp7CIS19IyzEvTrUCdgqN36OT_e8glY17BOCAydWhfe82JvPlkMRZjF-7pZCO2udbdQ-g"
+              alt="Futuristic white and brushed silver mechanical pedestal with two hinged side panels open outward"
+              className="w-auto h-72 md:h-80 object-contain mix-blend-multiply device-blend"
+            />
+
+            {/* Sequential Left & Right Wing Hinge-Opening Reveal Curtains */}
+            {!reducedMotion && (
+              <>
+                <motion.div
+                  initial={{ opacity: 0.92, rotateY: 0, scaleX: 1 }}
+                  animate={{ opacity: 0, rotateY: -78, scaleX: 0.35 }}
+                  transition={{ duration: 0.52, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+                  style={{ transformOrigin: 'right center' }}
+                  className="pointer-events-none absolute left-16 top-8 bottom-8 w-44 rounded-l-xl bg-gradient-to-r from-light-surface-container-high/90 to-light-surface-bright/70 border border-light-outline-variant/50 backdrop-blur-md"
+                  aria-hidden="true"
+                />
+                <motion.div
+                  initial={{ opacity: 0.92, rotateY: 0, scaleX: 1 }}
+                  animate={{ opacity: 0, rotateY: 78, scaleX: 0.35 }}
+                  transition={{ duration: 0.52, delay: 0.24, ease: [0.22, 1, 0.36, 1] }}
+                  style={{ transformOrigin: 'left center' }}
+                  className="pointer-events-none absolute right-16 top-8 bottom-8 w-44 rounded-r-xl bg-gradient-to-l from-light-surface-container-high/90 to-light-surface-bright/70 border border-light-outline-variant/50 backdrop-blur-md"
+                  aria-hidden="true"
+                />
+              </>
+            )}
+          </motion.div>
+
+          {/* Soft Studio Contact Shadow Beneath Central Machine */}
+          <div
+            className="pointer-events-none -mt-5 w-96 h-5 rounded-full bg-midnight-navy/15 blur-xl"
+            aria-hidden="true"
+          />
+
+          {/* Engraved Pedestal Identifier Pill */}
+          <div className="mt-2 inline-flex items-center gap-2 px-4 py-1 rounded-full bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant/80 shadow-sm">
+            <span className="w-1.5 h-1.5 rounded-full bg-electric-cyan" />
+            <span className="font-mono text-label-md text-light-on-surface uppercase tracking-widest tabular-nums">
+              FINDORA // {selectedId.toUpperCase()}
+            </span>
+          </div>
+        </motion.div>
+      );
+    };
+
+    type WorkflowMode = 'lost' | 'found' | 'match' | null;
+
+    const WORKFLOW_DETAILS: Record<Exclude<WorkflowMode, null>, {
+      badge: string;
+      title: string;
+      description: string;
+      cta: string;
+      steps: string[];
+    }> = {
+      lost: {
+        badge: 'LOST-ITEM WORKFLOW // SECTION A/1',
+        title: 'REPORT A LOST BELONGING',
+        description: 'Upload a photo or describe distinguishing marks, last seen location, and timeframe so FINDORA AI can begin autonomous cross-matching.',
+        cta: 'LAUNCH LOST ITEM INTAKE',
+        steps: ['01 // CAPTURE ITEM DETAILS & PHOTO', '02 // PIN LAST KNOWN LOCATION & TIME', '03 // ACTIVATE AI DETECTIVE MATCHING'],
+      },
+      found: {
+        badge: 'FOUND-ITEM WORKFLOW // SECTION B/2',
+        title: 'REPORT A FOUND ITEM',
+        description: 'Log an item you discovered with a quick photograph and pickup zone. FINDORA AI verifies ownership through detective challenge questions.',
+        cta: 'SUBMIT FOUND ITEM LOG',
+        steps: ['01 // UPLOAD FOUND ITEM PHOTO', '02 // LOG DISCOVERY LOCATION & TIME', '03 // GENERATE OWNERSHIP VERIFICATION'],
+      },
+      match: {
+        badge: 'MATCH DISCOVERY // 94.8% CONFIDENCE',
+        title: 'EXPLORE AI DETECTIVE MATCHES',
+        description: 'Inspect high-probability visual, temporal, and spatial correlations surfaced by the FINDORA AI investigation engine.',
+        cta: 'OPEN MATCH DOSSIER',
+        steps: ['01 // REVIEW VISUAL & LOCATION SIGNALS', '02 // ANSWER OWNERSHIP VERIFICATION', '03 // COORDINATE SAFE ITEM RETURN'],
+      },
+    };
+
+    const FindoraScenarioExperience: React.FC = () => {
+      const reducedMotion = useReducedMotion();
+      const [selectedId, setSelectedId] = useState<string>('case-ev-409');
+      const [activeWorkflow, setActiveWorkflow] = useState<WorkflowMode>(null);
+      const [workflowSubmitted, setWorkflowSubmitted] = useState(false);
+      const [itemTitle, setItemTitle] = useState('');
+      const [itemLocation, setItemLocation] = useState('');
+      const [isReturning, setIsReturning] = useState(false);
+      const [parallax, setParallax] = useState({ x: 0, y: 0 });
+      const [utcTime, setUtcTime] = useState('26:05');
+      const canvasRef = useRef<HTMLCanvasElement | null>(null);
+
+      useEffect(() => {
+        const params = new URLSearchParams(window.location.search);
+        const mode = params.get('mode');
+        if (mode === 'found') {
+          setSelectedId('section-b2');
+          setActiveWorkflow('found');
+        } else if (mode === 'lost') {
+          setSelectedId('section-a1');
+          setActiveWorkflow('lost');
+        } else if (mode === 'match') {
+          setSelectedId('match-948');
+          setActiveWorkflow('match');
+        }
+      }, []);
+
+      const handleSelectPanel = (id: string) => {
+        setSelectedId(id);
+        if (id === 'section-a1') {
+          window.location.href = '../lost-item/LostItemReporting.html';
+        } else if (id === 'section-b2') {
+          window.location.href = '../found-item/FoundItemReporting.html';
+        } else if (id === 'match-948') {
+          window.location.href = '../ai-matches/AIMatchResults.html';
+        } else {
+          window.location.href = '../dashboard/UserDashboard.html';
+        }
+      };
+
+      const handleBackToLanding = (e?: React.MouseEvent) => {
+        if (e) e.preventDefault();
+        if (isReturning) return;
+        if (reducedMotion) {
+          window.location.href = '../landing/FindoraLanding.html';
+          return;
+        }
+        setIsReturning(true);
+        setTimeout(() => {
+          window.location.href = '../landing/FindoraLanding.html';
+        }, 420);
+      };
+
+      useEffect(() => {
+        const updateClock = () => {
+          const now = new Date();
+          const mm = String(now.getUTCMinutes()).padStart(2, '0');
+          const ss = String(now.getUTCSeconds()).padStart(2, '0');
+          setUtcTime(`${mm}:${ss}`);
+        };
+        updateClock();
+        const timer = setInterval(updateClock, 1000);
+        return () => clearInterval(timer);
+      }, []);
+
+      // Slow atmospheric particles
+      useEffect(() => {
+        if (reducedMotion) return;
+        const canvas = canvasRef.current;
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        let width = (canvas.width = window.innerWidth);
+        let height = (canvas.height = window.innerHeight);
+
+        const particles = Array.from({ length: 24 }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: Math.random() * 1.4 + 0.5,
+          vx: (Math.random() - 0.5) * 0.18,
+          vy: (Math.random() - 0.5) * 0.18,
+          cyan: Math.random() > 0.72,
+        }));
+
+        const handleResize = () => {
+          width = canvas.width = window.innerWidth;
+          height = canvas.height = window.innerHeight;
+        };
+        window.addEventListener('resize', handleResize);
+
+        let rafId = 0;
+        const tick = () => {
+          ctx.clearRect(0, 0, width, height);
+          particles.forEach((p) => {
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.x < 0) p.x = width;
+            if (p.x > width) p.x = 0;
+            if (p.y < 0) p.y = height;
+            if (p.y > height) p.y = 0;
+
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = p.cyan ? 'rgba(0, 180, 216, 0.30)' : 'rgba(118, 118, 126, 0.22)';
+            ctx.fill();
+          });
+          rafId = requestAnimationFrame(tick);
+        };
+        rafId = requestAnimationFrame(tick);
+
+        return () => {
+          cancelAnimationFrame(rafId);
+          window.removeEventListener('resize', handleResize);
+        };
+      }, [reducedMotion]);
+
+      const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+        if (reducedMotion) return;
+        const rect = e.currentTarget.getBoundingClientRect();
+        setParallax({
+          x: (e.clientX - rect.left) / rect.width - 0.5,
+          y: (e.clientY - rect.top) / rect.height - 0.5,
+        });
+      };
+
+      const leftPanels = SCENARIO_PANELS.filter((p) => p.side === 'left');
+      const rightPanels = SCENARIO_PANELS.filter((p) => p.side === 'right');
+
+      return (
+        <motion.div
+          onMouseMove={handleMouseMove}
+          onMouseLeave={() => setParallax({ x: 0, y: 0 })}
+          animate={isReturning ? { opacity: 0.1, scale: 0.97 } : { opacity: 1, scale: 1 }}
+          transition={{ duration: 0.4, ease: 'easeInOut' }}
+          className="relative min-h-screen studio-atmosphere overflow-x-hidden flex flex-col justify-between"
+        >
+          {/* Subtle Atmospheric Light Rays & Particle Layer */}
+          <div className="pointer-events-none fixed inset-0 z-0 light-rays" aria-hidden="true" />
+          <canvas ref={canvasRef} className="pointer-events-none fixed inset-0 z-0 opacity-65" aria-hidden="true" />
+
+          {/* Minimal Top Navigation Bar with Back Navigation */}
+          <header className="relative z-30 w-full max-w-7xl mx-auto px-gutter-md md:px-gutter-xl pt-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div className="flex items-center gap-gutter-md">
+              <a
+                href="../landing/FindoraLanding.html"
+                onClick={handleBackToLanding}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-surface-container-lowest/85 hover:bg-light-surface-container-lowest border border-light-outline-variant/80 hover:border-electric-cyan font-mono text-label-md text-light-on-surface uppercase tracking-wider transition-colors"
+              >
+                <span className="material-symbols-outlined text-[15px]">arrow_back</span>
+                <span>LANDING</span>
+              </a>
+              <span className="font-mono text-label-md text-light-on-surface uppercase tracking-widest">FINDORA AI</span>
+            </div>
+            <nav aria-label="Primary Navigation" className="hidden md:flex items-center gap-gutter-lg">
+              <a
+                href="../ai-matches/AIMatchResults.html"
+                className="font-mono text-label-md text-light-on-surface-variant hover:text-light-on-surface uppercase tracking-wider transition-colors"
+              >
+                AI MATCHES
+              </a>
+              <a
+                href="../dashboard/UserDashboard.html"
+                className="font-mono text-label-md text-light-on-surface-variant hover:text-light-on-surface uppercase tracking-wider transition-colors"
+              >
+                DASHBOARD
+              </a>
+            </nav>
+            <div className="flex items-center gap-gutter-sm">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/70 font-mono text-label-md text-light-on-surface-variant uppercase tracking-wider">
+                <span className="w-1.5 h-1.5 rounded-full bg-electric-cyan" />
+                <span>LAB NODE 01</span>
+              </span>
+            </div>
+          </header>
+
+          {/* Main Centered Composition */}
+          <main className="relative z-10 flex-1 w-full max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col items-center justify-between py-gutter-sm">
+            {/* TOP: Dotted Matrix Emblem + Large Centered Heading */}
+            <section className="text-center flex flex-col items-center gap-gutter-sm mt-gutter-xs mb-gutter-sm">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="5" cy="5" r="1.4" className="fill-light-on-surface" />
+                <circle cx="19" cy="5" r="1.4" className="fill-light-on-surface" />
+                <circle cx="12" cy="12" r="1.6" className="fill-light-on-surface" />
+                <circle cx="5" cy="19" r="1.4" className="fill-light-on-surface" />
+                <circle cx="19" cy="19" r="1.4" className="fill-light-on-surface" />
+              </svg>
+
+              <h1 className="font-headline text-display-md-mobile md:text-display-lg text-light-on-surface uppercase tracking-tight leading-none text-balance">
+                CHOOSE YOUR INVESTIGATION
+                <br />
+                TO BEGIN EXPERIENCE
+              </h1>
+            </section>
+
+            {/* CENTER: Four Large Translucent Rectangular Glass Panels (2 Left, 2 Right) */}
+            <section aria-label="Investigation Scenarios" className="relative w-full my-gutter-sm">
+              {/* Desktop Horizontal 3D Arc */}
+              <div className="hidden lg:flex items-center justify-center gap-gutter-lg xl:gap-gutter-xl">
+                {/* LEFT PAIR */}
+                <div className="flex items-center gap-gutter-md xl:gap-gutter-lg">
+                  {leftPanels.map((panel, idx) => (
+                    <ScenarioGlassPanel
+                      key={panel.id}
+                      panel={panel}
+                      isSelected={selectedId === panel.id}
+                      onSelect={handleSelectPanel}
+                      parallax={parallax}
+                      reducedMotion={reducedMotion}
+                      index={idx}
+                    />
+                  ))}
+                </div>
+
+                {/* Central Breathing Space Above Mechanical Device */}
+                <div className="w-8 xl:w-14 shrink-0" aria-hidden="true" />
+
+                {/* RIGHT PAIR */}
+                <div className="flex items-center gap-gutter-md xl:gap-gutter-lg">
+                  {rightPanels.map((panel, idx) => (
+                    <ScenarioGlassPanel
+                      key={panel.id}
+                      panel={panel}
+                      isSelected={selectedId === panel.id}
+                      onSelect={handleSelectPanel}
+                      parallax={parallax}
+                      reducedMotion={reducedMotion}
+                      index={idx + 2}
+                    />
+                  ))}
+                </div>
+              </div>
+
+              {/* Mobile & Tablet Grid (< 1024px) */}
+              <div className="lg:hidden grid grid-cols-1 sm:grid-cols-2 gap-gutter-md justify-items-center">
+                {SCENARIO_PANELS.map((panel, idx) => (
+                  <ScenarioGlassPanel
+                    key={panel.id}
+                    panel={panel}
+                    isSelected={selectedId === panel.id}
+                    onSelect={handleSelectPanel}
+                    parallax={{ x: 0, y: 0 }}
+                    reducedMotion={reducedMotion}
+                    index={idx}
+                  />
+                ))}
+              </div>
+            </section>
+
+            {/* BOTTOM CENTER: Realistic Futuristic Winged Mechanical Pedestal */}
+            <section aria-label="Central Mechanical Device" className="w-full -mt-6">
+              <WingedMechanicalDevice
+                selectedId={selectedId}
+                parallax={parallax}
+                reducedMotion={reducedMotion}
+              />
+            </section>
+          </main>
+
+          {/* Bottom Telemetry Bar */}
+          <footer className="relative z-30 w-full max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-sm border-t border-light-outline-variant/50 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+            <div className="flex items-center gap-gutter-md">
+              <svg width="56" height="14" viewBox="0 0 56 14" fill="none" aria-hidden="true">
+                <rect x="0" y="0" width="2" height="14" className="fill-light-on-surface" />
+                <rect x="4" y="0" width="1" height="14" className="fill-light-on-surface" />
+                <rect x="7" y="0" width="3" height="14" className="fill-light-on-surface" />
+                <rect x="13" y="0" width="1.5" height="14" className="fill-light-on-surface" />
+                <rect x="17" y="0" width="2.5" height="14" className="fill-light-on-surface" />
+                <rect x="22" y="0" width="1" height="14" className="fill-light-on-surface" />
+                <rect x="26" y="0" width="3" height="14" className="fill-light-on-surface" />
+                <rect x="32" y="0" width="1.5" height="14" className="fill-light-on-surface" />
+                <rect x="36" y="0" width="2" height="14" className="fill-light-on-surface" />
+                <rect x="41" y="0" width="1" height="14" className="fill-light-on-surface" />
+                <rect x="45" y="0" width="3" height="14" className="fill-light-on-surface" />
+                <rect x="51" y="0" width="2" height="14" className="fill-light-on-surface" />
+              </svg>
+              <span className="font-mono text-mono-md text-light-on-surface tabular-nums">{utcTime}</span>
+              <span className="hidden md:inline font-mono text-body-sm text-light-on-surface-variant uppercase">
+                SELECT A SCENARIO PANEL TO INITIALIZE INVESTIGATION
+              </span>
+            </div>
+            <p className="font-mono text-body-sm text-light-on-surface-variant uppercase">
+              FINDORA AI // AUTONOMOUS LOST &amp; FOUND LABORATORY
+            </p>
+          </footer>
+
+          {/* Active Investigation Path Workflow Overlay */}
+          {activeWorkflow && (
+            <div
+              className="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-midnight-navy/25 backdrop-blur-sm"
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="workflow-modal-title"
+            >
+              <motion.div
+                initial={reducedMotion ? undefined : { opacity: 0, y: 16, scale: 0.97 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                transition={{ type: 'spring', stiffness: 280, damping: 24 }}
+                className="w-full max-w-lg rounded-lg bg-light-surface-container-lowest/95 backdrop-blur-2xl border border-electric-cyan/60 p-gutter-lg scenario-glass"
+              >
+                <div className="flex items-center justify-between gap-gutter-sm mb-gutter-sm">
+                  <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-secondary-container/70 font-mono text-label-md text-light-on-secondary-container uppercase tracking-wider">
+                    <span className="w-1.5 h-1.5 rounded-full bg-electric-cyan" />
+                    <span>{WORKFLOW_DETAILS[activeWorkflow].badge}</span>
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setActiveWorkflow(null)}
+                    className="p-1.5 rounded-full hover:bg-light-surface-container-high text-light-on-surface-variant transition-colors"
+                    aria-label="Close workflow panel"
+                  >
+                    <span className="material-symbols-outlined text-[18px]">close</span>
+                  </button>
+                </div>
+
+                <h2 id="workflow-modal-title" className="font-headline text-headline-lg text-light-on-surface uppercase tracking-tight mb-2">
+                  {WORKFLOW_DETAILS[activeWorkflow].title}
+                </h2>
+                <p className="font-body text-body-md text-light-on-surface-variant mb-gutter-md">
+                  {WORKFLOW_DETAILS[activeWorkflow].description}
+                </p>
+
+                {workflowSubmitted ? (
+                  <div className="p-gutter-md rounded-md bg-light-secondary-container/45 border border-electric-cyan/60 mb-gutter-lg space-y-1.5">
+                    <div className="flex items-center gap-2 font-mono text-label-md text-light-on-surface uppercase tracking-wider">
+                      <span className="material-symbols-outlined text-[18px] text-light-secondary">verified</span>
+                      <span>
+                        {activeWorkflow === 'match'
+                          ? 'OWNERSHIP SIGNAL CONFIRMED // HANDOFF READY'
+                          : 'CASE REGISTERED // AI DETECTIVE SCAN ACTIVE'}
+                      </span>
+                    </div>
+                    <p className="font-body text-body-sm text-light-on-surface-variant">
+                      {itemTitle ? `Logged "${itemTitle}"` : 'Evidence dossier'} has been indexed into FINDORA LAB NODE 01 for autonomous matching.
+                    </p>
+                  </div>
+                ) : activeWorkflow === 'match' ? (
+                  <div className="space-y-3 mb-gutter-lg">
+                    <div className="flex items-center gap-3 p-3 rounded-md bg-light-surface-container-low border border-light-outline-variant/60">
+                      <img
+                        src="https://lh3.googleusercontent.com/aida/ALJJyrC2VlEopwJAazONCj_jrM9Z1FL6fKeQ9H-mB5iawKmwHodKX1xMsk80r1xRomnSUMhZ4oS8qiqfAgsd6yw6Hkp6xLRX5e9kWtmimr8njVZat1QmO5Isfd94DR6lzk5EDkytsMkQ-31jmRKrfzcTvUssAHuWAaoZy8tP1TaPPwRnZMO8FLYnVO4J5fOHjBGNw2Y0tHbqzb8rnsZNhI4O6Y7gR1zJSnZRGR_Nx3h--aClR2mSTejpwGNxlLLl5enT"
+                        alt="Matched steel chronograph"
+                        className="w-16 h-16 rounded object-cover border border-light-outline-variant/50"
+                      />
+                      <div className="min-w-0">
+                        <p className="font-headline text-title-md text-light-on-surface uppercase">STEEL CHRONOGRAPH // 94.8% MATCH</p>
+                        <p className="font-mono text-body-sm text-light-on-surface-variant">CIVIC ATRIUM // DESK 04 • 18 MIN AGO</p>
+                      </div>
+                    </div>
+                    <input
+                      type="text"
+                      value={itemTitle}
+                      onChange={(e) => setItemTitle(e.target.value)}
+                      placeholder="Verify unique serial or engraving detail..."
+                      className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant focus:border-electric-cyan focus:ring-1 focus:ring-electric-cyan font-body text-body-md text-light-on-surface"
+                    />
+                  </div>
+                ) : (
+                  <div className="space-y-3 mb-gutter-lg">
+                    <input
+                      type="text"
+                      value={itemTitle}
+                      onChange={(e) => setItemTitle(e.target.value)}
+                      placeholder={activeWorkflow === 'lost' ? 'Item name (e.g. Silver Rangefinder Camera)' : 'Found item (e.g. Wireless Studio Headphones)'}
+                      className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant focus:border-electric-cyan focus:ring-1 focus:ring-electric-cyan font-body text-body-md text-light-on-surface"
+                    />
+                    <input
+                      type="text"
+                      value={itemLocation}
+                      onChange={(e) => setItemLocation(e.target.value)}
+                      placeholder={activeWorkflow === 'lost' ? 'Last seen location & approximate time' : 'Discovery location & pickup desk'}
+                      className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant focus:border-electric-cyan focus:ring-1 focus:ring-electric-cyan font-body text-body-md text-light-on-surface"
+                    />
+                  </div>
+                )}
+
+                <div className="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <button
+                    type="button"
+                    onClick={() => setActiveWorkflow(null)}
+                    className="px-4 py-2.5 rounded-md border border-light-outline-variant font-mono text-label-md text-light-on-surface-variant uppercase tracking-wider hover:bg-light-surface-container-low transition-colors"
+                  >
+                    RETURN TO SELECTION
+                  </button>
+                  {workflowSubmitted ? (
+                    <button
+                      type="button"
+                      onClick={handleBackToLanding}
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-midnight-navy hover:bg-light-primary text-light-on-primary font-mono text-label-md uppercase tracking-wider transition-colors"
+                    >
+                      <span>RETURN TO LANDING</span>
+                      <span className="material-symbols-outlined text-[16px]">home</span>
+                    </button>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => setWorkflowSubmitted(true)}
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-midnight-navy hover:bg-light-primary text-light-on-primary font-mono text-label-md uppercase tracking-wider transition-colors"
+                    >
+                      <span>{WORKFLOW_DETAILS[activeWorkflow].cta}</span>
+                      <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+                    </button>
+                  )}
+                </div>
+              </motion.div>
+            </div>
+          )}
+        </motion.div>
+      );
+    };
+
+    const rootEl = document.getElementById('root');
+    if (rootEl) {
+      const root = ReactDOM.createRoot(rootEl);
+      root.render(<FindoraScenarioExperience />);
+    }
+  </script>
+  <script>
+    (function () {
+      var src = document.getElementById('findora-tsx');
+      if (!src || !window.Babel) return;
+      var compiled = window.Babel.transform(src.textContent, {
+        presets: ['typescript', ['react', { runtime: 'classic' }]],
+        filename: 'FindoraLanding.tsx'
+      }).code;
+      (new Function(compiled))();
+    })();
+  </script>
+
+
+</body></html>

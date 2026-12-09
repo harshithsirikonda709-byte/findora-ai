@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+@theme {
+  --color-electric-cyan: #00B4D8;
+  --color-electric-cyan-glow: #50D9FE;
+  --color-midnight-navy: #0B132B;
+  --color-silver-chrome: #D8DADD;
+  --color-success: #0F766E;
+  --color-on-success: #FFFFFF;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+
+  --color-light-primary: #131A33;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #282F49;
+  --color-light-on-primary-container: #EFF0FF;
+  --color-light-secondary: #00677D;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #DBF5FF;
+  --color-light-on-secondary-container: #003642;
+  --color-light-tertiary: #5D4127;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEEE2;
+  --color-light-on-tertiary-container: #2C1603;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F7F9FC;
+  --color-light-on-background: #191C1E;
+  --color-light-surface: #F7F9FC;
+  --color-light-surface-dim: #D8DADD;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4F7;
+  --color-light-surface-container: #ECEEF1;
+  --color-light-surface-container-high: #E6E8EB;
+  --color-light-surface-container-highest: #E0E3E6;
+  --color-light-on-surface: #191C1E;
+  --color-light-surface-variant: #E3E1EA;
+  --color-light-on-surface-variant: #45464D;
+  --color-light-outline: #76767E;
+  --color-light-outline-variant: #C6C6CE;
+  --color-light-inverse-surface: #2D3133;
+  --color-light-inverse-on-surface: #EFF1F4;
+  --color-light-inverse-primary: #BEC5E5;
+
+  --font-display: "Blinker", sans-serif;
+  --font-headline: "Blinker", sans-serif;
+  --font-title: "Blinker", sans-serif;
+  --font-body: "Ubuntu", sans-serif;
+  --font-label: "Ubuntu", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 60px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-display-md: 42px;
+  --text-display-md--line-height: 46px;
+  --text-display-md--letter-spacing: -0.25px;
+  --text-display-md--font-weight: 600;
+
+  --text-display-md-mobile: 28px;
+  --text-display-md-mobile--line-height: 32px;
+  --text-display-md-mobile--letter-spacing: 0px;
+  --text-display-md-mobile--font-weight: 600;
+
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 38px;
+  --text-headline-lg--letter-spacing: 0px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--letter-spacing: 0.25px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 500;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 21px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0.1px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.25px;
+  --text-label-lg--font-weight: 500;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.4px;
+  --text-label-md--font-weight: 500;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.6px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 18px;
+  --text-mono-md--letter-spacing: 0.2px;
+  --text-mono-md--font-weight: 400;
+
+  --text-mono-sm: 11px;
+  --text-mono-sm--line-height: 15px;
+  --text-mono-sm--letter-spacing: 0.4px;
+  --text-mono-sm--font-weight: 400;
+
+  --transition-duration-state-change: 150ms;
+  --transition-timing-function-state-change: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Pearl-white and silver cinematic studio backdrop */
+.studio-atmosphere {
+  background: radial-gradient(
+    ellipse 78% 60% at 50% 60%,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(238, 241, 245, 0.94) 50%,
+    rgba(214, 218, 224, 0.90) 100%
+  );
+}
+
+.studio-atmosphere-top {
+  background: radial-gradient(
+    ellipse 80% 60% at 50% 25%,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(238, 241, 245, 0.94) 55%,
+    rgba(214, 218, 224, 0.90) 100%
+  );
+}
+
+/* Subtle atmospheric light rays */
+.light-rays {
+  background: conic-gradient(
+    from 180deg at 50% 68%,
+    transparent 0deg,
+    rgba(255, 255, 255, 0.44) 18deg,
+    transparent 36deg,
+    rgba(0, 180, 216, 0.06) 54deg,
+    transparent 72deg,
+    rgba(255, 255, 255, 0.38) 92deg,
+    transparent 114deg,
+    rgba(0, 180, 216, 0.05) 134deg,
+    transparent 154deg,
+    rgba(255, 255, 255, 0.40) 172deg,
+    transparent 184deg
+  );
+}
+
+/* Translucent frosted glass panel elevation */
+.scenario-glass {
+  box-shadow:
+    0 30px 60px -14px rgba(11, 19, 43, 0.13),
+    0 6px 16px -4px rgba(11, 19, 43, 0.06),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.92);
+}
+
+.glass-panel {
+  box-shadow:
+    0 26px 52px -12px rgba(11, 19, 43, 0.12),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.92);
+}
+
+/* Soft radial edge fade for studio product renders */
+.device-blend {
+  -webkit-mask-image: radial-gradient(ellipse 68% 68% at 50% 52%, #000 40%, rgba(0, 0, 0, 0.56) 66%, transparent 95%);
+  mask-image: radial-gradient(ellipse 68% 68% at 50% 52%, #000 40%, rgba(0, 0, 0, 0.56) 66%, transparent 95%);
+}
+
+/* Animated cyan light pulse along thin connecting lines */
+@keyframes pulseLine {
+  0% {
+    stroke-dashoffset: 180;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+.pulse-beam {
+  stroke-dasharray: 26 154;
+  animation: pulseLine 3.4s linear infinite;
+}
+
+@keyframes seamPulse {
+  0%, 100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.78;
+  }
+}
+.seam-glow {
+  animation: seamPulse 4.2s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+.wing-glow {
+  animation: pulseGlow 4.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse-beam,
+  .seam-glow,
+  .wing-glow {
+    animation: none !important;
+  }
+}

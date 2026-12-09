@@ -1,0 +1,514 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FINDORA AI — Lost Item Reporting</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76c079e7eaa07476===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-cyan': '#00B4D8',
+        'electric-cyan-glow': '#50D9FE',
+        'midnight-navy': '#0B132B',
+        'silver-chrome': '#D8DADD',
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#131A33',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#282F49',
+        'light-on-primary-container': '#EFF0FF',
+        'light-secondary': '#00677D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBF5FF',
+        'light-on-secondary-container': '#003642',
+        'light-tertiary': '#5D4127',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEE2',
+        'light-on-tertiary-container': '#2C1603',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D8DADD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F7',
+        'light-surface-container': '#ECEEF1',
+        'light-surface-container-high': '#E6E8EB',
+        'light-surface-container-highest': '#E0E3E6',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E3E1EA',
+        'light-on-surface-variant': '#45464D',
+        'light-outline': '#76767E',
+        'light-outline-variant': '#C6C6CE',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F4',
+        'light-inverse-primary': '#BEC5E5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#BEC5E5',
+        'dark-on-primary': '#282F49',
+        'dark-primary-container': '#0B132B',
+        'dark-on-primary-container': '#EFF0FF',
+        'dark-secondary': '#4CD6FB',
+        'dark-on-secondary': '#003642',
+        'dark-secondary-container': '#004E5F',
+        'dark-on-secondary-container': '#DBF5FF',
+        'dark-tertiary': '#E8BF9D',
+        'dark-on-tertiary': '#442B13',
+        'dark-tertiary-container': '#442B13',
+        'dark-on-tertiary-container': '#FFEEE2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101416',
+        'dark-on-background': '#E0E3E6',
+        'dark-surface': '#101416',
+        'dark-surface-dim': '#101416',
+        'dark-surface-bright': '#363A3C',
+        'dark-surface-container-lowest': '#0B0F11',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2D',
+        'dark-surface-container-highest': '#323538',
+        'dark-on-surface': '#E0E3E6',
+        'dark-surface-variant': '#45464D',
+        'dark-on-surface-variant': '#C6C6CE',
+        'dark-outline': '#909098',
+        'dark-outline-variant': '#45464D',
+        'dark-inverse-surface': '#E0E3E6',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#565D79',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Blinker"', 'sans-serif'],
+        'headline': ['"Blinker"', 'sans-serif'],
+        'title': ['"Blinker"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Ubuntu"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['42px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '15px', letterSpacing: '0.4px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '180ms',
+        'panel-float': '6000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'panel-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'panel-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Blinker:wght@300;400;600;700&amp;family=Ubuntu:wght@400;500;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/framer-motion@11.11.17/dist/framer-motion.js"></script>
+  <script crossorigin src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; vertical-align: middle; }
+    .studio-atmosphere {
+      background: radial-gradient(ellipse 80% 60% at 50% 25%, rgba(255, 255, 255, 0.98) 0%, rgba(238, 241, 245, 0.94) 55%, rgba(214, 218, 224, 0.90) 100%);
+    }
+    .glass-panel {
+      box-shadow: 0 26px 52px -12px rgba(11, 19, 43, 0.12), inset 0 1px 0 0 rgba(255, 255, 255, 0.92);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div id="root"></div>
+
+  <script id="findora-tsx" type="text/plain" data-stitch-original-script="929047f04f7a17f5===../../images/evidence_camera_lost.jpg|||64bc008cc3066d4d===../../images/evidence_glasses_lost.jpg">
+    const { useState } = React;
+    const { motion } = window.Motion;
+
+    const MAP_ZONES = [
+      { id: 'T3', label: 'Terminal 3 — Gate B12', x: '26%', y: '34%' },
+      { id: 'CA', label: 'Civic Atrium — West Concourse', x: '54%', y: '48%' },
+      { id: 'CM', label: 'Central Metro — North Exit', x: '74%', y: '66%' },
+    ];
+
+    const LostItemReporting: React.FC = () => {
+      const [step, setStep] = useState<1 | 2 | 3>(1);
+      const [itemName, setItemName] = useState('Silver Rangefinder Camera');
+      const [category, setCategory] = useState('Electronics & Optics');
+      const [description, setDescription] = useState('Compact silver 35mm rangefinder camera with black leatherette body wrap and 35mm lens.');
+      const [dateLost, setDateLost] = useState('2026-12-09');
+      const [timeLost, setTimeLost] = useState('14:15');
+      const [selectedZone, setSelectedZone] = useState('Terminal 3 — Gate B12');
+      const [characteristics, setCharacteristics] = useState('Small scratch near right strap lug; UV filter attached.');
+      const [contactPref, setContactPref] = useState('Encrypted In-App Relay');
+      const [errorMsg, setErrorMsg] = useState('');
+      const [submitting, setSubmitting] = useState(false);
+
+      const handleNext = () => {
+        if (step === 1 && (!itemName.trim() || !description.trim())) {
+          setErrorMsg('Please enter an item name and detailed description.');
+          return;
+        }
+        if (step === 2 && !selectedZone.trim()) {
+          setErrorMsg('Please select or enter the last known location.');
+          return;
+        }
+        setErrorMsg('');
+        setStep((s) => (s < 3 ? ((s + 1) as 1 | 2 | 3) : s));
+      };
+
+      const handleSubmit = (e: React.FormEvent) => {
+        e.preventDefault();
+        if (!characteristics.trim()) {
+          setErrorMsg('Please include at least one identifying characteristic for verification.');
+          return;
+        }
+        setErrorMsg('');
+        setSubmitting(true);
+        setTimeout(() => {
+          window.location.href = '../ai-matches/AIMatchResults.html';
+        }, 700);
+      };
+
+      return (
+        <div className="min-h-screen studio-atmosphere flex flex-col justify-between">
+          <header className="w-full max-w-7xl mx-auto px-gutter-md md:px-gutter-xl pt-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div className="flex items-center gap-gutter-md">
+              <a
+                href="../investigation-selection/InvestigationSelection.html"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-surface-container-lowest/85 hover:bg-light-surface-container-lowest border border-light-outline-variant/80 hover:border-electric-cyan font-mono text-label-md text-light-on-surface uppercase tracking-wider transition-colors"
+              >
+                <span className="material-symbols-outlined text-[15px]">arrow_back</span>
+                <span>SELECTION</span>
+              </a>
+              <a href="../landing/FindoraLanding.html" className="font-mono text-label-md text-light-on-surface uppercase tracking-widest">
+                FINDORA AI
+              </a>
+            </div>
+            <nav className="hidden md:flex items-center gap-gutter-lg">
+              <a href="../ai-matches/AIMatchResults.html" className="font-mono text-label-md text-light-on-surface-variant hover:text-light-on-surface uppercase tracking-wider">AI MATCHES</a>
+              <a href="../dashboard/UserDashboard.html" className="font-mono text-label-md text-light-on-surface-variant hover:text-light-on-surface uppercase tracking-wider">DASHBOARD</a>
+            </nav>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-container-lowest/85 border border-light-outline-variant/75 font-mono text-label-md text-light-on-surface-variant uppercase tracking-wider">
+              <span className="w-1.5 h-1.5 rounded-full bg-electric-cyan" />
+              <span>STEP {step} OF 3</span>
+            </span>
+          </header>
+
+          <main className="flex-1 w-full max-w-5xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-lg space-y-gutter-md">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div>
+                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-secondary-container/60 font-mono text-label-md text-light-on-secondary-container uppercase tracking-widest mb-2">
+                  <span>SECTION A/1 // MULTI-STEP LOST ITEM INTAKE</span>
+                </span>
+                <h1 className="font-headline text-display-md-mobile md:text-headline-lg text-light-on-surface uppercase tracking-tight">
+                  LOST ITEM REPORTING
+                </h1>
+              </div>
+
+              <div className="flex items-center gap-2 font-mono text-label-md">
+                {[
+                  { n: 1, label: '01 ITEM & PHOTOS' },
+                  { n: 2, label: '02 TIME & MAP' },
+                  { n: 3, label: '03 IDENTIFIERS' },
+                ].map((s) => (
+                  <button
+                    key={s.n}
+                    type="button"
+                    onClick={() => setStep(s.n as 1 | 2 | 3)}
+                    className={`px-3 py-1.5 rounded-full border transition-colors ${
+                      step === s.n
+                        ? 'bg-midnight-navy text-light-on-primary border-midnight-navy'
+                        : 'bg-light-surface-container-lowest/80 text-light-on-surface-variant border-light-outline-variant'
+                    }`}
+                  >
+                    {s.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <motion.form
+              onSubmit={handleSubmit}
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="rounded-lg bg-light-surface-container-lowest/85 backdrop-blur-2xl border border-light-outline-variant/70 p-gutter-lg glass-panel space-y-5"
+            >
+              {errorMsg && (
+                <div className="p-3 rounded-md bg-light-error-container text-light-on-error-container font-mono text-body-sm">
+                  {errorMsg}
+                </div>
+              )}
+
+              {step === 1 && (
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+                  <div className="lg:col-span-7 space-y-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label className="block font-mono text-label-md text-light-on-surface-variant uppercase mb-1.5">ITEM NAME *</label>
+                        <input
+                          type="text"
+                          required
+                          value={itemName}
+                          onChange={(e) => setItemName(e.target.value)}
+                          className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant focus:border-electric-cyan font-body text-body-md"
+                        />
+                      </div>
+                      <div>
+                        <label className="block font-mono text-label-md text-light-on-surface-variant uppercase mb-1.5">ITEM CATEGORY</label>
+                        <select
+                          value={category}
+                          onChange={(e) => setCategory(e.target.value)}
+                          className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant focus:border-electric-cyan font-body text-body-md"
+                        >
+                          <option>Electronics &amp; Optics</option>
+                          <option>Keys &amp; Access Fobs</option>
+                          <option>Watches &amp; Jewelry</option>
+                          <option>Eyewear &amp; Accessories</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div>
+                      <label className="block font-mono text-label-md text-light-on-surface-variant uppercase mb-1.5">DETAILED DESCRIPTION *</label>
+                      <textarea
+                        rows={4}
+                        required
+                        value={description}
+                        onChange={(e) => setDescription(e.target.value)}
+                        className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant focus:border-electric-cyan font-body text-body-md"
+                      />
+                    </div>
+                  </div>
+
+                  {/* Multiple Photo Upload Previews */}
+                  <div className="lg:col-span-5 space-y-3">
+                    <label className="block font-mono text-label-md text-light-on-surface-variant uppercase">UPLOAD MULTIPLE PHOTOGRAPHS (2 ATTACHED)</label>
+                    <div className="grid grid-cols-2 gap-2.5">
+                      <div className="relative h-28 rounded-md overflow-hidden border border-electric-cyan/60">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWcND4_VqIbLiSOiSAa3ppUxg_XRTJeJxe0sbSR0WCeX68D5E9997Z8Frw85ApGxay7MTOvYFQ5ZDe57weL1mJ_P45wi5jRgqkl8UeSYtXfluljWcNOeFwAIH2Gmajnau5QXel0IBUCkmzhd6cVyxP88hlg8sNsPCA55W3RA6jf96ATa-QB2GBXO7o0ciYZgOIIIKYUb4XEkfax4CmCIw75xAI1-oTS_1ZR3Aw3gK4tLWpJUSQ-OBFV-JobLzt" alt="Upload preview 1" className="w-full h-full object-cover" />
+                        <span className="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-midnight-navy/80 font-mono text-[10px] text-white">IMG_01</span>
+                      </div>
+                      <div className="relative h-28 rounded-md overflow-hidden border border-light-outline-variant/60">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDC9H42uyjJphxs602LC8yzgb4ryPBxjDhtF5xwUrlk9aWcYCLKN6xLRBr2fA6R_At4oXjWLKFHWZCaxZ4A4dVlywmKWJ-sWxHquI6R3fjyqMi3X0axTDgmUH7585SMibxSvcO6SJt6IPLluEhFjZ0gcCSve1eLjzgLumQo7gNd-6LPrjY17dm8XQ3ixRqz2O-3N_9EPEEconH-_yYpWXIgaTVGgJA82V0mOR7t_2VIdDwCdQchmMqvhgYavYXP" alt="Upload preview 2" className="w-full h-full object-cover" />
+                        <span className="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-midnight-navy/80 font-mono text-[10px] text-white">IMG_02</span>
+                      </div>
+                    </div>
+                    <div className="p-3 rounded-md bg-light-surface-container-low border border-dashed border-light-outline-variant text-center">
+                      <span className="material-symbols-outlined text-[18px] text-light-secondary block">add_photo_alternate</span>
+                      <span className="font-mono text-body-sm text-light-on-surface-variant uppercase">ADD MORE ANGLES</span>
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {step === 2 && (
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+                  <div className="lg:col-span-5 space-y-4">
+                    <div>
+                      <label className="block font-mono text-label-md text-light-on-surface-variant uppercase mb-1.5">DATE LOST</label>
+                      <input
+                        type="date"
+                        value={dateLost}
+                        onChange={(e) => setDateLost(e.target.value)}
+                        className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant font-body text-body-md"
+                      />
+                    </div>
+                    <div>
+                      <label className="block font-mono text-label-md text-light-on-surface-variant uppercase mb-1.5">APPROXIMATE TIME LOST (UTC)</label>
+                      <input
+                        type="time"
+                        value={timeLost}
+                        onChange={(e) => setTimeLost(e.target.value)}
+                        className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant font-body text-body-md"
+                      />
+                    </div>
+                    <div>
+                      <label className="block font-mono text-label-md text-light-on-surface-variant uppercase mb-1.5">LAST KNOWN LOCATION</label>
+                      <input
+                        type="text"
+                        required
+                        value={selectedZone}
+                        onChange={(e) => setSelectedZone(e.target.value)}
+                        className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant font-body text-body-md"
+                      />
+                    </div>
+                  </div>
+
+                  {/* Interactive Map Location Selection */}
+                  <div className="lg:col-span-7 space-y-2">
+                    <label className="block font-mono text-label-md text-light-on-surface-variant uppercase">MAP LOCATION SELECTION (CLICK PIN)</label>
+                    <div className="relative h-60 rounded-md bg-light-surface-container-low border border-light-outline-variant overflow-hidden">
+                      <svg className="w-full h-full opacity-35" viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M0 60 H400 M0 120 H400 M0 180 H400 M100 0 V240 M200 0 V240 M300 0 V240" stroke="#76767E" strokeWidth="0.7" />
+                        <circle cx="200" cy="120" r="75" stroke="#00B4D8" strokeWidth="1" strokeDasharray="4 4" fill="none" />
+                      </svg>
+                      {MAP_ZONES.map((z) => {
+                        const active = selectedZone === z.label;
+                        return (
+                          <button
+                            key={z.id}
+                            type="button"
+                            onClick={() => setSelectedZone(z.label)}
+                            style={{ left: z.x, top: z.y }}
+                            className={`-translate-x-1/2 -translate-y-1/2 absolute px-2.5 py-1 rounded-full font-mono text-[11px] border shadow-sm transition-all ${
+                              active
+                                ? 'bg-midnight-navy text-white border-electric-cyan scale-105'
+                                : 'bg-white/90 text-light-on-surface border-light-outline-variant hover:border-electric-cyan'
+                            }`}
+                          >
+                            {z.id} // {z.label.split(' — ')[0]}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {step === 3 && (
+                <div className="space-y-4">
+                  <div>
+                    <label className="block font-mono text-label-md text-light-on-surface-variant uppercase mb-1.5">IDENTIFYING CHARACTERISTICS (PRIVATE)</label>
+                    <textarea
+                      rows={3}
+                      required
+                      value={characteristics}
+                      onChange={(e) => setCharacteristics(e.target.value)}
+                      className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant focus:border-electric-cyan font-body text-body-md"
+                    />
+                  </div>
+                  <div>
+                    <label className="block font-mono text-label-md text-light-on-surface-variant uppercase mb-1.5">CONTACT PREFERENCE</label>
+                    <select
+                      value={contactPref}
+                      onChange={(e) => setContactPref(e.target.value)}
+                      className="w-full px-3.5 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant font-body text-body-md"
+                    >
+                      <option>Encrypted In-App Relay</option>
+                      <option>Email Notification + Relay</option>
+                      <option>SMS Alert + Security Desk Handoff</option>
+                    </select>
+                  </div>
+                </div>
+              )}
+
+              <div className="flex flex-wrap items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant/50">
+                {step > 1 ? (
+                  <button
+                    type="button"
+                    onClick={() => setStep((s) => (s - 1) as 1 | 2 | 3)}
+                    className="px-4 py-2.5 rounded-md border border-light-outline-variant font-mono text-label-md text-light-on-surface uppercase tracking-wider"
+                  >
+                    PREVIOUS STEP
+                  </button>
+                ) : (
+                  <a
+                    href="../investigation-selection/InvestigationSelection.html"
+                    className="px-4 py-2.5 rounded-md border border-light-outline-variant font-mono text-label-md text-light-on-surface-variant uppercase tracking-wider"
+                  >
+                    CANCEL
+                  </a>
+                )}
+
+                {step < 3 ? (
+                  <button
+                    type="button"
+                    onClick={handleNext}
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-midnight-navy hover:bg-light-primary text-light-on-primary font-mono text-label-md uppercase tracking-widest"
+                  >
+                    <span>NEXT STEP</span>
+                    <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+                  </button>
+                ) : (
+                  <button
+                    type="submit"
+                    disabled={submitting}
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-midnight-navy hover:bg-light-primary text-light-on-primary font-mono text-label-md uppercase tracking-widest shadow-md"
+                  >
+                    <span>{submitting ? 'DISPATCHING AI SCAN...' : 'SUBMIT LOST ITEM REPORT'}</span>
+                    <span className="material-symbols-outlined text-[16px]">radar</span>
+                  </button>
+                )}
+              </div>
+            </motion.form>
+          </main>
+
+          <footer className="w-full max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-sm border-t border-light-outline-variant/50 flex items-center justify-between">
+            <span className="font-mono text-body-sm text-light-on-surface-variant uppercase">FINDORA AI // LOST ITEM REPORTING</span>
+            <a href="../ai-matches/AIMatchResults.html" className="font-mono text-body-sm text-light-secondary uppercase hover:underline">SKIP TO AI MATCHES</a>
+          </footer>
+        </div>
+      );
+    };
+
+    ReactDOM.createRoot(document.getElementById('root')!).render(<LostItemReporting />);
+  </script>
+  <script>
+    (function () {
+      var src = document.getElementById('findora-tsx');
+      if (!src || !window.Babel) return;
+      var compiled = window.Babel.transform(src.textContent, {
+        presets: ['typescript', ['react', { runtime: 'classic' }]],
+        filename: 'LostItemReporting.tsx'
+      }).code;
+      (new Function(compiled))();
+    })();
+  </script>
+
+
+</body></html>

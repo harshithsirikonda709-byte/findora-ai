@@ -1,0 +1,6 @@
+{
+  "name": "FINDORA AI",
+  "description": "Autonomous AI lost and found detective that discovers visual, spatial, and temporal connections between lost belongings and rightful owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
